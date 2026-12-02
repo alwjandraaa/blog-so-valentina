@@ -1,0 +1,13 @@
+---
+title: "📝 Tarea en clase 2: Planificación de Procesos"
+description: "Ejercicios prácticos de planificación de CPU."
+date: 2026-11-05
+categories: [Tarea en clase, Planificación]
+toc: true
+---
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/clase-planificacion.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/clase-planificacion.pdf"></iframe>

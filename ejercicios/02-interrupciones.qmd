@@ -1,0 +1,20 @@
+---
+title: "1. Máquina hipotética"
+description: "2 ejercicios · Seguimiento de PC, AC, IR y fases de búsqueda/ejecución."
+categories: [Ejecución]
+toc: true
+---
+
+## 📋 Resumen
+
+Resolución paso a paso de dos ejercicios de ejecución de instrucciones en máquina hipotética, detallando el estado de memoria y los registros `PC`, `AC` e `IR`.
+
+## 📄 Solución en PDF (Página 1)
+
+[📥 Descargar PDF completo](../archivos/ejercicios-propuestos.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/ejercicios-propuestos.pdf#page=1"></iframe>
+
+## ✅ Conclusión
+
+Mediante estos ejercicios se verifica el ciclo de instrucción (búsqueda y ejecución) y cómo se actualizan los registros del procesador y las direcciones de memoria en cada paso.

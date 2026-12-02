@@ -1,0 +1,13 @@
+---
+title: "🔬 Laboratorio 6"
+description: "Informe de la práctica de laboratorio 6."
+date: 2026-11-30
+categories: [Laboratorio]
+toc: true
+---
+
+## 📄 Informe en PDF
+
+[📥 Descargar PDF](../archivos/lab-06.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/lab-06.pdf"></iframe>

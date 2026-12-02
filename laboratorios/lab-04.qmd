@@ -1,0 +1,13 @@
+---
+title: "🔬 Laboratorio 4"
+description: "Informe y anexo de la práctica de laboratorio 4."
+date: 2026-11-10
+categories: [Laboratorio]
+toc: true
+---
+
+## 📄 Informe Principal (Lab 4)
+
+[📥 Descargar Lab 4](../archivos/lab-04.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/lab-04.pdf"></iframe>

@@ -1,0 +1,20 @@
+---
+title: "4. Concurrencia"
+description: "2 ejercicios · Sincronización de procesos e hilos con semáforos."
+categories: [Concurrencia]
+toc: true
+---
+
+## 📋 Resumen
+
+Resolución de problemas de sincronización mediante operaciones `Wait` y `Signal` sobre semáforos para garantizar el orden de ejecución entre procesos ($P_1, P_2, P_3$) y alternancia estricta entre hilos ($A$ y $B$).
+
+## 📄 Solución en PDF (Página 10)
+
+[📥 Descargar PDF completo](../archivos/ejercicios-propuestos.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/ejercicios-propuestos.pdf#page=10"></iframe>
+
+## ✅ Conclusión
+
+El uso adecuado de semáforos binarios y generales evita condiciones de carrera y asegura secuencias deterministas en sistemas concurrentes.

@@ -1,0 +1,13 @@
+---
+title: "🔬 Laboratorio 3"
+description: "Informe de la práctica de laboratorio 3."
+date: 2026-10-28
+categories: [Laboratorio]
+toc: true
+---
+
+## 📄 Informe en PDF
+
+[📥 Descargar PDF](../archivos/lab-03.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/lab-03.pdf"></iframe>

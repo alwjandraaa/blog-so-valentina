@@ -1,0 +1,12 @@
+---
+title: "5. Ejercicios propuestos (Parte 2)"
+description: "Segunda recopilación de ejercicios propuestos resueltos."
+categories: [Práctica]
+toc: true
+---
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/ejercicios-propuestos-2.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/ejercicios-propuestos-2.pdf"></iframe>

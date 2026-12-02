@@ -1,0 +1,20 @@
+---
+title: "3. Planificación de procesos"
+description: "3 ejercicios (18 variantes) · FCFS, SJF, SRTF, RR y prioridades (Pág. 49–51)."
+categories: [Planificación]
+toc: true
+---
+
+## 📋 Resumen
+
+Resolución completa de los ejercicios de planificación (páginas 49, 50 y 51) aplicando los algoritmos **FCFS**, **FCFS con prioridad**, **SJF**, **SRTF**, **Round Robin ($q=2$)** y **RR con prioridad**, junto con sus diagramas de Gantt y tablas comparativas de tiempos medios de respuesta, retorno y espera.
+
+## 📄 Solución en PDF (Páginas 2 a 9)
+
+[📥 Descargar PDF completo](../archivos/ejercicios-propuestos.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/ejercicios-propuestos.pdf#page=2"></iframe>
+
+## ✅ Conclusión
+
+La comparación de métricas medias demuestra cómo los algoritmos apropiativos como **SRTF** y **SJF** minimizan el tiempo medio de espera frente a esquemas secuenciales como FCFS.

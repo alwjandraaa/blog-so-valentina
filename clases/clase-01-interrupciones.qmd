@@ -1,0 +1,13 @@
+---
+title: "📝 Tarea en clase 1: Múltiples Interrupciones"
+description: "Resolución de ejercicio sobre gestión de múltiples interrupciones."
+date: 2026-10-20
+categories: [Tarea en clase, Ejecución]
+toc: true
+---
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/clase-interrupciones.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/clase-interrupciones.pdf"></iframe>
