@@ -1,0 +1,43 @@
+---
+title: "👩‍💻 Acerca de mí"
+---
+
+```bash
+$ whoami
+valentina.armijos
+$ cat curso.txt
+Sistemas Operativos — 2026
+```
+
+¡Hola! 👋 Soy **Valentina Armijos**, estudiante universitaria. Este espacio funciona como mi cuaderno digital para la asignatura de **Sistemas Operativos** ⚡, donde documento de forma ordenada mis deberes, tareas en clase, laboratorios y ejercicios propuestos.
+
+## 🎯 Organización del sitio
+
+- 📂 **Deberes:** tareas resueltas con su procedimiento detallado y respaldo en PDF.
+- 📝 **Tarea en clase:** ejercicios prácticos desarrollados en clase.
+- 🔬 **Laboratorios:** informes técnicos sobre Linux, Bash y gestión de recursos.
+- 🎯 **Ejercicios propuestos:** resolución estructurada por bloques temáticos.
+
+## 📚 Contenidos del curso
+
+| Bloque | Temas |
+|---|---|
+| 🧱 Fundamentos | 1. Introducción · 2. Tipos y arquitecturas |
+| ⚙️ Ejecución | 3. Máquina hipotética · 4. Llamadas al sistema · 5. Interrupciones |
+| 🔄 Procesos e hilos | 6. Estados · 7. PCB · 8. Swapping · 9. `fork`, `exec`, `wait` · 10. Hilos |
+| 🔒 Concurrencia | 12. Programación concurrente · 13. Sección crítica · 14. Mutex · 15. Interbloqueo · 16. Semáforos · 17. Problemas clásicos · 18. Monitores |
+| 📨 Comunicación | 11. IPC · 19. Paso de mensajes · 24. Señales POSIX · 25. Sockets |
+| ⏱️ Planificación | 20. FCFS, SJF, SRTF, RR y prioridades · 21. Prioridades dinámicas · 22. MLQ · 23. MLFQ |
+| 🐧 Linux | 26. Introducción y comandos básicos |
+
+## 🛠️ Stack de herramientas
+
+- 🐧 Linux (Ubuntu / WSL) y terminal Bash
+- 💻 Visual Studio Code
+- 📄 Quarto Website
+- 🌐 Git y GitHub Pages
+
+## 📬 Contacto
+
+- GitHub: [TU-USUARIO-GITHUB](https://github.com/TU-USUARIO-GITHUB)
+- Correo: valentina.armijos@ejemplo.com

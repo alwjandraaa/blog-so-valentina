@@ -1,0 +1,23 @@
+---
+title: "1. Máquina hipotética"
+description: "2 ejercicios · 2_INTRODUCCION, diap. 66–67."
+categories: [Ejecución]
+toc: true
+lightbox: true
+---
+
+## 📚 Material de origen
+
+2_INTRODUCCION, diap. 66–67.
+
+## 📋 Ejercicio 1
+
+### Enunciado
+
+Escribe aquí el enunciado o activa la imagen cuando la subas a `imagenes/`:
+
+<!-- ![Enunciado del ejercicio 1](../imagenes/maquina-ej1.png){width=100%} -->
+
+## ✅ Conclusión
+
+Escribe aquí lo aprendido sobre los registros PC, AC e IR.

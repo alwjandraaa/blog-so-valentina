@@ -1,0 +1,11 @@
+---
+title: "🎯 Ejercicios propuestos"
+listing:
+  contents: ejercicios
+  type: default
+  sort: "title asc"
+  categories: true
+  fields: [title, description, categories]
+---
+
+🧩 Ejercicios propuestos de Sistemas Operativos, organizados por bloque temático.

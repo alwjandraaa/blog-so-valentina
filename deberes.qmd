@@ -1,0 +1,11 @@
+---
+title: "📂 Deberes"
+listing:
+  contents: deberes
+  type: default
+  sort: "date desc"
+  categories: true
+  fields: [date, title, description, categories]
+---
+
+✏️ Entregas y deberes de Sistemas Operativos ordenados del más reciente al más antiguo.

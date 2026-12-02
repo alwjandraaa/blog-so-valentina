@@ -1,0 +1,26 @@
+---
+title: "📂 Deber 1: Máquina hipotética e interrupciones"
+description: "Seguimiento de instrucciones y línea de tiempo."
+date: 2026-12-02
+categories: [Deber]
+toc: true
+lightbox: true
+---
+
+## 📋 Enunciado
+
+Escribe aquí el enunciado o pega la imagen cuando la tengas:
+
+<!-- ![Enunciado del ejercicio 1](../imagenes/ejer1-d1.png){width=100%} -->
+
+## 📄 Solución en PDF
+
+<!-- Quita estas marcas de comentario cuando subas el PDF a la carpeta archivos/
+[📥 Descargar PDF](../archivos/deber-01.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/deber-01.pdf"></iframe>
+-->
+
+## ✅ Conclusión
+
+Escribe aquí tus conclusiones sobre la tarea.

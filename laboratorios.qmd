@@ -1,0 +1,11 @@
+---
+title: "🔬 Laboratorios"
+listing:
+  contents: laboratorios
+  type: default
+  sort: "date desc"
+  categories: true
+  fields: [date, title, description, categories]
+---
+
+🐧 Prácticas de laboratorio con comandos, resultados y conclusiones.

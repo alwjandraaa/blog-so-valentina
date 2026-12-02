@@ -1,0 +1,41 @@
+project:
+  type: website
+  resources:
+    - "archivos/*.pdf"
+    - "imagenes/*.png"
+    - "imagenes/*.jpg"
+    - "imagenes/*.jpeg"
+
+lang: es
+
+website:
+  title: "⚡ Sistemas Operativos"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: "🏡 Inicio"
+      - href: deberes.qmd
+        text: "📂 Deberes"
+      - href: clases.qmd
+        text: "📝 Tarea en clase"
+      - href: laboratorios.qmd
+        text: "🔬 Laboratorios"
+      - href: ejercicios.qmd
+        text: "🎯 Ejercicios propuestos"
+      - href: about.qmd
+        text: "👩‍💻 Acerca de mí"
+    right:
+      - icon: github
+        href: https://github.com/TU-USUARIO-GITHUB
+  page-footer:
+    center: "© 2026 Valentina Armijos · ⚡ Sistemas Operativos · Desarrollado con Quarto"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    code-copy: true
+    smooth-scroll: true

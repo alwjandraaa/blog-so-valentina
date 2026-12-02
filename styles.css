@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Fira+Code:wght@400;600&display=swap');
+
+:root {
+  --primario: #4c1d95;
+  --primario-medio: #6d28d9;
+  --acento: #f43f5e;
+  --acento-hover: #e11d48;
+  --fondo-oscuro: #1e1b4b;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+}
+
+h2 {
+  border-bottom: 2px solid var(--acento) !important;
+  padding-bottom: 0.3rem;
+}
+
+a {
+  color: var(--primario-medio);
+}
+
+a:hover {
+  color: var(--acento);
+}
+
+/* ---------- Código ---------- */
+code, pre, .sourceCode {
+  font-family: 'Fira Code', monospace !important;
+}
+
+pre {
+  border-radius: 10px;
+  border-left: 4px solid var(--acento);
+}
+
+/* ---------- Barra de navegación ---------- */
+.navbar {
+  background: linear-gradient(90deg, var(--fondo-oscuro), var(--primario)) !important;
+  border-bottom: 4px solid var(--acento);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .navbar-title,
+.navbar .bi {
+  color: #ffffff !important;
+}
+
+.navbar .navbar-brand {
+  font-weight: 700;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #fda4af !important;
+}
+
+/* ---------- Encabezado Hero ---------- */
+.hero {
+  text-align: center;
+  padding: 3.5rem 2rem;
+  margin-bottom: 2.5rem;
+  border-radius: 18px;
+  color: #f5f3ff;
+  background: linear-gradient(135deg, var(--fondo-oscuro), var(--primario-medio));
+  border-bottom: 6px solid var(--acento);
+  box-shadow: 0 12px 30px rgba(30, 27, 75, 0.28);
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 2.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  opacity: 0.95;
+  margin-bottom: 0;
+}
+
+/* ---------- Tarjetas ---------- */
+.card-post {
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-left: 6px solid var(--primario-medio);
+  border-radius: 14px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.2rem;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.card-post:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(109, 40, 217, 0.22);
+  border-left-color: var(--acento);
+}
+
+.card-post h3 {
+  margin-top: 0;
+}
+
+.card-post a {
+  font-weight: 600;
+}
+
+/* ---------- Etiquetas ---------- */
+.etiqueta {
+  display: inline-block;
+  background: var(--acento);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.8rem;
+  border-radius: 999px;
+  margin-right: 0.3rem;
+}
+
+/* ---------- Listados ---------- */
+.quarto-listing .listing-title {
+  font-weight: 700;
+  color: var(--primario-medio);
+}
+
+.quarto-listing .listing-item {
+  border-left: 5px solid var(--primario-medio);
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.quarto-listing .listing-item:hover {
+  border-left-color: var(--acento);
+}
+
+.listing-category {
+  background: var(--acento) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 999px !important;
+}
+
+/* ---------- Botón de descarga y visor PDF ---------- */
+.btn-descarga,
+a.btn-descarga {
+  display: inline-block;
+  background: var(--acento);
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 0.6rem 1.4rem;
+  border-radius: 10px;
+  text-decoration: none;
+  margin-bottom: 1rem;
+  transition: background 0.2s;
+}
+
+.btn-descarga:hover,
+a.btn-descarga:hover {
+  background: var(--primario-medio);
+  color: #ffffff !important;
+}
+
+.visor-pdf {
+  width: 100%;
+  height: 800px;
+  border: 3px solid var(--primario-medio);
+  border-radius: 12px;
+}
+
+/* ---------- Tablas ---------- */
+table thead th {
+  background: var(--primario);
+  color: #ffffff;
+}
+
+/* ---------- Pie de página ---------- */
+.nav-footer {
+  font-size: 0.85rem;
+  border-top: 3px solid var(--acento);
+}

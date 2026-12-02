@@ -1,0 +1,74 @@
+---
+title: ""
+toc: false
+---
+
+::: {.hero}
+# ⚡ Sistemas Operativos
+Portafolio académico de **Valentina Armijos**: deberes, tareas en clase, laboratorios y ejercicios propuestos.
+:::
+
+## 🗂️ Secciones del Portafolio
+
+::: {.card-post}
+### 📂 Deberes
+<span class="etiqueta">✏️ Tareas</span>
+Entregas semanales con enunciados y resolución paso a paso.
+
+[Explorar deberes →](deberes.qmd)
+:::
+
+::: {.card-post}
+### 📝 Tarea en clase
+<span class="etiqueta">💡 Práctica</span>
+Actividades y ejercicios desarrollados durante las sesiones de clase.
+
+[Explorar tareas en clase →](clases.qmd)
+:::
+
+::: {.card-post}
+### 🔬 Laboratorios
+<span class="etiqueta">🐧 Linux</span>
+<span class="etiqueta">⚙️ Informes</span>
+Prácticas de laboratorio, administración de procesos, memoria y scripting.
+
+[Explorar laboratorios →](laboratorios.qmd)
+:::
+
+::: {.card-post}
+### 🎯 Ejercicios propuestos
+<span class="etiqueta">🧩 5 bloques</span>
+<span class="etiqueta">📚 Estudio</span>
+Resolución por bloques: máquina hipotética, interrupciones, planificación, colas y concurrencia.
+
+[Explorar ejercicios propuestos →](ejercicios.qmd)
+:::
+
+## 📚 Temario de la materia
+
+1. Introducción a los Sistemas Operativos.
+2. Tipos y arquitecturas de Sistemas Operativos.
+3. Máquina hipotética y ejecución de instrucciones.
+4. Llamadas al sistema.
+5. Interrupciones simples y múltiples.
+6. Procesos y estados de los procesos.
+7. Estructuras de control de procesos.
+8. Procesos suspendidos y swapping.
+9. Creación de procesos (`fork`, `exec`, `wait`).
+10. Hilos y modelos multihilo.
+11. Comunicación entre procesos (IPC).
+12. Programación concurrente.
+13. Condiciones de carrera y sección crítica.
+14. Exclusión mutua (Mutex).
+15. Interbloqueo e inanición.
+16. Semáforos binarios y generales.
+17. Problemas clásicos de sincronización.
+18. Monitores.
+19. Paso de mensajes.
+20. Planificación de procesos (FCFS, SJF, SRTF, RR y prioridades).
+21. Prioridades dinámicas.
+22. Colas multinivel (MLQ).
+23. Colas multinivel con realimentación (MLFQ).
+24. Señales POSIX.
+25. Sockets.
+26. Introducción a Linux y comandos básicos.

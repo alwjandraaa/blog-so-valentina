@@ -1,0 +1,11 @@
+---
+title: "📝 Tarea en clase"
+listing:
+  contents: clases
+  type: default
+  sort: "date desc"
+  categories: true
+  fields: [date, title, description, categories]
+---
+
+💡 Actividades y ejercicios resueltos durante las sesiones de clase.

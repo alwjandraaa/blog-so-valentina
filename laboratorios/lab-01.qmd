@@ -1,0 +1,23 @@
+---
+title: "🔬 Laboratorio 1: Comandos básicos en Linux"
+description: "Navegación, gestión de archivos y procesos desde Bash."
+date: 2026-12-02
+categories: [Laboratorio, Linux]
+toc: true
+---
+
+## 📋 Resumen
+
+Práctica inicial de terminal Linux y administración básica de procesos.
+
+## 💻 Comandos principales
+
+```bash
+pwd
+ls -la
+ps aux
+```
+
+## ✅ Conclusiones
+
+Escribe aquí tus conclusiones del laboratorio.
