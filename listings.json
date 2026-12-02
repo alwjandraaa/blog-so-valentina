@@ -2,13 +2,20 @@
   {
     "listing": "/laboratorios.html",
     "items": [
+      "/laboratorios/lab-06.html",
+      "/laboratorios/lab-05.html",
+      "/laboratorios/lab-04.html",
+      "/laboratorios/lab-03.html",
       "/laboratorios/lab-01.html"
     ]
   },
   {
     "listing": "/clases.html",
     "items": [
-      "/clases/clase-01.html"
+      "/clases/clase-04-semaforos.html",
+      "/clases/clase-03-mutex.html",
+      "/clases/clase-02-planificacion.html",
+      "/clases/clase-01-interrupciones.html"
     ]
   },
   {
@@ -20,7 +27,11 @@
   {
     "listing": "/ejercicios.html",
     "items": [
-      "/ejercicios/01-maquina-hipotetica.html"
+      "/ejercicios/01-maquina-hipotetica.html",
+      "/ejercicios/02-interrupciones.html",
+      "/ejercicios/03-planificacion.html",
+      "/ejercicios/04-concurrencia.html",
+      "/ejercicios/05-ejercicios-adicionales.html"
     ]
   }
 ]

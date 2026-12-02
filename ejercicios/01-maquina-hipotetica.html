@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="2 ejercicios · 2_INTRODUCCION, diap. 66–67.">
+<meta name="description" content="2 ejercicios · Seguimiento de PC, AC, IR y fases de búsqueda/ejecución.">
 
 <title>1. Máquina hipotética – ⚡ Sistemas Operativos</title>
 <style>
@@ -320,11 +320,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">En esta página</h2>
    
   <ul>
-  <li><a href="#material-de-origen" id="toc-material-de-origen" class="nav-link active" data-scroll-target="#material-de-origen">📚 Material de origen</a></li>
-  <li><a href="#ejercicio-1" id="toc-ejercicio-1" class="nav-link" data-scroll-target="#ejercicio-1">📋 Ejercicio 1</a>
-  <ul class="collapse">
-  <li><a href="#enunciado" id="toc-enunciado" class="nav-link" data-scroll-target="#enunciado">Enunciado</a></li>
-  </ul></li>
+  <li><a href="#resumen" id="toc-resumen" class="nav-link active" data-scroll-target="#resumen">📋 Resumen</a></li>
+  <li><a href="#solución-en-pdf-página-1" id="toc-solución-en-pdf-página-1" class="nav-link" data-scroll-target="#solución-en-pdf-página-1">📄 Solución en PDF (Página 1)</a></li>
   <li><a href="#conclusión" id="toc-conclusión" class="nav-link" data-scroll-target="#conclusión">✅ Conclusión</a></li>
   </ul>
 </nav>
@@ -343,7 +340,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    2 ejercicios · 2_INTRODUCCION, diap. 66–67.
+    2 ejercicios · Seguimiento de PC, AC, IR y fases de búsqueda/ejecución.
   </div>
 </div>
 
@@ -360,21 +357,19 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="material-de-origen" class="level2">
-<h2 class="anchored" data-anchor-id="material-de-origen">📚 Material de origen</h2>
-<p>2_INTRODUCCION, diap. 66–67.</p>
+<section id="resumen" class="level2">
+<h2 class="anchored" data-anchor-id="resumen">📋 Resumen</h2>
+<p>Resolución paso a paso de dos ejercicios de ejecución de instrucciones en máquina hipotética, detallando el estado de memoria y los registros <code>PC</code>, <code>AC</code> e <code>IR</code>.</p>
 </section>
-<section id="ejercicio-1" class="level2">
-<h2 class="anchored" data-anchor-id="ejercicio-1">📋 Ejercicio 1</h2>
-<section id="enunciado" class="level3">
-<h3 class="anchored" data-anchor-id="enunciado">Enunciado</h3>
-<p>Escribe aquí el enunciado o activa la imagen cuando la subas a <code>imagenes/</code>:</p>
-<!-- ![Enunciado del ejercicio 1](../imagenes/maquina-ej1.png){width=100%} -->
-</section>
+<section id="solución-en-pdf-página-1" class="level2">
+<h2 class="anchored" data-anchor-id="solución-en-pdf-página-1">📄 Solución en PDF (Página 1)</h2>
+<p><a href="../archivos/ejercicios-propuestos.pdf" class="btn-descarga">📥 Descargar PDF completo</a></p>
+<iframe class="visor-pdf" src="../archivos/ejercicios-propuestos.pdf#page=1">
+</iframe>
 </section>
 <section id="conclusión" class="level2">
 <h2 class="anchored" data-anchor-id="conclusión">✅ Conclusión</h2>
-<p>Escribe aquí lo aprendido sobre los registros PC, AC e IR.</p>
+<p>Mediante estos ejercicios se verifica el ciclo de instrucción (búsqueda y ejecución) y cómo se actualizan los registros del procesador y las direcciones de memoria en cada paso.</p>
 
 
 </section>
@@ -501,7 +496,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/alwjandraaa\.github\.io\/blog-so-valentina\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
