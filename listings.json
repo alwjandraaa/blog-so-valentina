@@ -1,0 +1,26 @@
+[
+  {
+    "listing": "/laboratorios.html",
+    "items": [
+      "/laboratorios/lab-01.html"
+    ]
+  },
+  {
+    "listing": "/clases.html",
+    "items": [
+      "/clases/clase-01.html"
+    ]
+  },
+  {
+    "listing": "/deberes.html",
+    "items": [
+      "/deberes/deber-01.html"
+    ]
+  },
+  {
+    "listing": "/ejercicios.html",
+    "items": [
+      "/ejercicios/01-maquina-hipotetica.html"
+    ]
+  }
+]

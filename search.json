@@ -1,0 +1,191 @@
+[
+  {
+    "objectID": "laboratorios.html",
+    "href": "laboratorios.html",
+    "title": "🔬 Laboratorios",
+    "section": "",
+    "text": "🐧 Prácticas de laboratorio con comandos, resultados y conclusiones.\n\n\n\n\n\n\n\n\n\n🔬 Laboratorio 1: Comandos básicos en Linux\n\n\n\nLaboratorio\n\nLinux\n\n\n\n\nNavegación, gestión de archivos y procesos desde Bash.\n\n\n\n\n\n\n2 dic 2026\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "⚡ Sistemas Operativos",
+    "section": "",
+    "text": "Portafolio académico de Valentina Armijos: deberes, tareas en clase, laboratorios y ejercicios propuestos."
+  },
+  {
+    "objectID": "index.html#secciones-del-portafolio",
+    "href": "index.html#secciones-del-portafolio",
+    "title": "⚡ Sistemas Operativos",
+    "section": "🗂️ Secciones del Portafolio",
+    "text": "🗂️ Secciones del Portafolio\n\n📂 Deberes\n✏️ Tareas Entregas semanales con enunciados y resolución paso a paso.\nExplorar deberes →\n\n\n📝 Tarea en clase\n💡 Práctica Actividades y ejercicios desarrollados durante las sesiones de clase.\nExplorar tareas en clase →\n\n\n🔬 Laboratorios\n🐧 Linux ⚙️ Informes Prácticas de laboratorio, administración de procesos, memoria y scripting.\nExplorar laboratorios →\n\n\n🎯 Ejercicios propuestos\n🧩 5 bloques 📚 Estudio Resolución por bloques: máquina hipotética, interrupciones, planificación, colas y concurrencia.\nExplorar ejercicios propuestos →"
+  },
+  {
+    "objectID": "index.html#temario-de-la-materia",
+    "href": "index.html#temario-de-la-materia",
+    "title": "⚡ Sistemas Operativos",
+    "section": "📚 Temario de la materia",
+    "text": "📚 Temario de la materia\n\nIntroducción a los Sistemas Operativos.\nTipos y arquitecturas de Sistemas Operativos.\nMáquina hipotética y ejecución de instrucciones.\nLlamadas al sistema.\nInterrupciones simples y múltiples.\nProcesos y estados de los procesos.\nEstructuras de control de procesos.\nProcesos suspendidos y swapping.\nCreación de procesos (fork, exec, wait).\nHilos y modelos multihilo.\nComunicación entre procesos (IPC).\nProgramación concurrente.\nCondiciones de carrera y sección crítica.\nExclusión mutua (Mutex).\nInterbloqueo e inanición.\nSemáforos binarios y generales.\nProblemas clásicos de sincronización.\nMonitores.\nPaso de mensajes.\nPlanificación de procesos (FCFS, SJF, SRTF, RR y prioridades).\nPrioridades dinámicas.\nColas multinivel (MLQ).\nColas multinivel con realimentación (MLFQ).\nSeñales POSIX.\nSockets.\nIntroducción a Linux y comandos básicos."
+  },
+  {
+    "objectID": "ejercicios/01-maquina-hipotetica.html",
+    "href": "ejercicios/01-maquina-hipotetica.html",
+    "title": "1. Máquina hipotética",
+    "section": "",
+    "text": "2_INTRODUCCION, diap. 66–67."
+  },
+  {
+    "objectID": "ejercicios/01-maquina-hipotetica.html#material-de-origen",
+    "href": "ejercicios/01-maquina-hipotetica.html#material-de-origen",
+    "title": "1. Máquina hipotética",
+    "section": "",
+    "text": "2_INTRODUCCION, diap. 66–67."
+  },
+  {
+    "objectID": "ejercicios/01-maquina-hipotetica.html#ejercicio-1",
+    "href": "ejercicios/01-maquina-hipotetica.html#ejercicio-1",
+    "title": "1. Máquina hipotética",
+    "section": "📋 Ejercicio 1",
+    "text": "📋 Ejercicio 1\n\nEnunciado\nEscribe aquí el enunciado o activa la imagen cuando la subas a imagenes/:"
+  },
+  {
+    "objectID": "ejercicios/01-maquina-hipotetica.html#conclusión",
+    "href": "ejercicios/01-maquina-hipotetica.html#conclusión",
+    "title": "1. Máquina hipotética",
+    "section": "✅ Conclusión",
+    "text": "✅ Conclusión\nEscribe aquí lo aprendido sobre los registros PC, AC e IR."
+  },
+  {
+    "objectID": "deberes/deber-01.html",
+    "href": "deberes/deber-01.html",
+    "title": "📂 Deber 1: Máquina hipotética e interrupciones",
+    "section": "",
+    "text": "Escribe aquí el enunciado o pega la imagen cuando la tengas:"
+  },
+  {
+    "objectID": "deberes/deber-01.html#enunciado",
+    "href": "deberes/deber-01.html#enunciado",
+    "title": "📂 Deber 1: Máquina hipotética e interrupciones",
+    "section": "",
+    "text": "Escribe aquí el enunciado o pega la imagen cuando la tengas:"
+  },
+  {
+    "objectID": "deberes/deber-01.html#solución-en-pdf",
+    "href": "deberes/deber-01.html#solución-en-pdf",
+    "title": "📂 Deber 1: Máquina hipotética e interrupciones",
+    "section": "📄 Solución en PDF",
+    "text": "📄 Solución en PDF"
+  },
+  {
+    "objectID": "deberes/deber-01.html#conclusión",
+    "href": "deberes/deber-01.html#conclusión",
+    "title": "📂 Deber 1: Máquina hipotética e interrupciones",
+    "section": "✅ Conclusión",
+    "text": "✅ Conclusión\nEscribe aquí tus conclusiones sobre la tarea."
+  },
+  {
+    "objectID": "clases/clase-01.html",
+    "href": "clases/clase-01.html",
+    "title": "📝 Tarea en clase 1: Introducción",
+    "section": "",
+    "text": "Introducción a los Sistemas Operativos."
+  },
+  {
+    "objectID": "clases/clase-01.html#tema",
+    "href": "clases/clase-01.html#tema",
+    "title": "📝 Tarea en clase 1: Introducción",
+    "section": "",
+    "text": "Introducción a los Sistemas Operativos."
+  },
+  {
+    "objectID": "clases/clase-01.html#desarrollo",
+    "href": "clases/clase-01.html#desarrollo",
+    "title": "📝 Tarea en clase 1: Introducción",
+    "section": "✏️ Desarrollo",
+    "text": "✏️ Desarrollo\nEscribe aquí la resolución de los ejercicios realizados en clase."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "👩‍💻 Acerca de mí",
+    "section": "",
+    "text": "$ whoami\nvalentina.armijos\n$ cat curso.txt\nSistemas Operativos — 2026\n¡Hola! 👋 Soy Valentina Armijos, estudiante universitaria. Este espacio funciona como mi cuaderno digital para la asignatura de Sistemas Operativos ⚡, donde documento de forma ordenada mis deberes, tareas en clase, laboratorios y ejercicios propuestos."
+  },
+  {
+    "objectID": "about.html#organización-del-sitio",
+    "href": "about.html#organización-del-sitio",
+    "title": "👩‍💻 Acerca de mí",
+    "section": "🎯 Organización del sitio",
+    "text": "🎯 Organización del sitio\n\n📂 Deberes: tareas resueltas con su procedimiento detallado y respaldo en PDF.\n📝 Tarea en clase: ejercicios prácticos desarrollados en clase.\n🔬 Laboratorios: informes técnicos sobre Linux, Bash y gestión de recursos.\n🎯 Ejercicios propuestos: resolución estructurada por bloques temáticos."
+  },
+  {
+    "objectID": "about.html#contenidos-del-curso",
+    "href": "about.html#contenidos-del-curso",
+    "title": "👩‍💻 Acerca de mí",
+    "section": "📚 Contenidos del curso",
+    "text": "📚 Contenidos del curso\n\n\n\n\n\n\n\nBloque\nTemas\n\n\n\n\n🧱 Fundamentos\n1. Introducción · 2. Tipos y arquitecturas\n\n\n⚙️ Ejecución\n3. Máquina hipotética · 4. Llamadas al sistema · 5. Interrupciones\n\n\n🔄 Procesos e hilos\n6. Estados · 7. PCB · 8. Swapping · 9. fork, exec, wait · 10. Hilos\n\n\n🔒 Concurrencia\n12. Programación concurrente · 13. Sección crítica · 14. Mutex · 15. Interbloqueo · 16. Semáforos · 17. Problemas clásicos · 18. Monitores\n\n\n📨 Comunicación\n11. IPC · 19. Paso de mensajes · 24. Señales POSIX · 25. Sockets\n\n\n⏱️ Planificación\n20. FCFS, SJF, SRTF, RR y prioridades · 21. Prioridades dinámicas · 22. MLQ · 23. MLFQ\n\n\n🐧 Linux\n26. Introducción y comandos básicos"
+  },
+  {
+    "objectID": "about.html#stack-de-herramientas",
+    "href": "about.html#stack-de-herramientas",
+    "title": "👩‍💻 Acerca de mí",
+    "section": "🛠️ Stack de herramientas",
+    "text": "🛠️ Stack de herramientas\n\n🐧 Linux (Ubuntu / WSL) y terminal Bash\n💻 Visual Studio Code\n📄 Quarto Website\n🌐 Git y GitHub Pages"
+  },
+  {
+    "objectID": "about.html#contacto",
+    "href": "about.html#contacto",
+    "title": "👩‍💻 Acerca de mí",
+    "section": "📬 Contacto",
+    "text": "📬 Contacto\n\nGitHub: TU-USUARIO-GITHUB\nCorreo: valentina.armijos@ejemplo.com"
+  },
+  {
+    "objectID": "clases.html",
+    "href": "clases.html",
+    "title": "📝 Tarea en clase",
+    "section": "",
+    "text": "💡 Actividades y ejercicios resueltos durante las sesiones de clase.\n\n\n\n\n\n\n\n\n\n📝 Tarea en clase 1: Introducción\n\n\n\nTarea en clase\n\n\n\n\nEjercicios desarrollados durante la sesión de clase.\n\n\n\n\n\n\n2 dic 2026\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "deberes.html",
+    "href": "deberes.html",
+    "title": "📂 Deberes",
+    "section": "",
+    "text": "✏️ Entregas y deberes de Sistemas Operativos ordenados del más reciente al más antiguo.\n\n\n\n\n\n\n\n\n\n📂 Deber 1: Máquina hipotética e interrupciones\n\n\n\nDeber\n\n\n\n\nSeguimiento de instrucciones y línea de tiempo.\n\n\n\n\n\n\n2 dic 2026\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "ejercicios.html",
+    "href": "ejercicios.html",
+    "title": "🎯 Ejercicios propuestos",
+    "section": "",
+    "text": "🧩 Ejercicios propuestos de Sistemas Operativos, organizados por bloque temático.\n\n\n\n\n\n\n\n\n\n1. Máquina hipotética\n\n\n\nEjecución\n\n\n\n\n2 ejercicios · 2_INTRODUCCION, diap. 66–67.\n\n\n\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "laboratorios/lab-01.html",
+    "href": "laboratorios/lab-01.html",
+    "title": "🔬 Laboratorio 1: Comandos básicos en Linux",
+    "section": "",
+    "text": "Práctica inicial de terminal Linux y administración básica de procesos."
+  },
+  {
+    "objectID": "laboratorios/lab-01.html#resumen",
+    "href": "laboratorios/lab-01.html#resumen",
+    "title": "🔬 Laboratorio 1: Comandos básicos en Linux",
+    "section": "",
+    "text": "Práctica inicial de terminal Linux y administración básica de procesos."
+  },
+  {
+    "objectID": "laboratorios/lab-01.html#comandos-principales",
+    "href": "laboratorios/lab-01.html#comandos-principales",
+    "title": "🔬 Laboratorio 1: Comandos básicos en Linux",
+    "section": "💻 Comandos principales",
+    "text": "💻 Comandos principales\npwd\nls -la\nps aux"
+  },
+  {
+    "objectID": "laboratorios/lab-01.html#conclusiones",
+    "href": "laboratorios/lab-01.html#conclusiones",
+    "title": "🔬 Laboratorio 1: Comandos básicos en Linux",
+    "section": "✅ Conclusiones",
+    "text": "✅ Conclusiones\nEscribe aquí tus conclusiones del laboratorio."
+  }
+]
